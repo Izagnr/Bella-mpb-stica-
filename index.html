@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Bella Mpbística</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fffaf5;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #f7cfd8;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .buttons button {
+      margin: 10px;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+      background-color: #c9d6c5;
+      transition: 0.3s;
+    }
+
+    .buttons button:hover {
+      background-color: #aab8a4;
+    }
+
+    .musicas {
+      margin-top: 30px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      margin: 15px auto;
+      padding: 15px;
+      border-radius: 15px;
+      width: 80%;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    a {
+      color: #d97b93;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>Bella Mpbística 🎶</header>
+
+<div class="container">
+  <h2>Escolha um sentimento</h2>
+
+  <div class="buttons">
+    <button onclick="mostrar('amor')">💕 Amor</button>
+    <button onclick="mostrar('tristeza')">🌧️ Tristeza</button>
+    <button onclick="mostrar('paz')">🌿 Paz</button>
+    <button onclick="mostrar('saudade')">😭 Saudade</button>
+  </div>
+
+  <div class="musicas" id="resultado"></div>
+</div>
+
+<script>
+  function mostrar(tipo) {
+    const resultado = document.getElementById("resultado");
+
+    let conteudo = "";
+
+    if (tipo === "amor") {
+      conteudo = `
+        <div class="card">
+          <p><strong>Tom Jobim - Wave</strong></p>
+          <p>"É impossível ser feliz sozinho"</p>
+          <a href="https://www.youtube.com/watch?v=Zt7M5eVJ2x4" target="_blank">Ouvir</a>
+        </div>
+
+        <div class="card">
+          <p><strong>Marisa Monte - Ainda Bem</strong></p>
+          <p>"Ainda bem que você vive comigo"</p>
+          <a href="https://www.youtube.com/watch?v=7qJ0eYy4KZ8" target="_blank">Ouvir</a>
+        </div>
+      `;
+    }
+
+    if (tipo === "tristeza") {
+      conteudo = `
+        <div class="card">
+          <p><strong>Chico Buarque - Construção</strong></p>
+          <p>"Morreu na contramão atrapalhando o tráfego"</p>
+          <a href="https://www.youtube.com/watch?v=vmGrRmXivmM" target="_blank">Ouvir</a>
+        </div>
+
+        <div class="card">
+          <p><strong>Elis Regina - Atrás da Porta</strong></p>
+          <p>"E me agarrei nos teus cabelos"</p>
+          <a href="https://www.youtube.com/watch?v=H0b5K5zJmXo" target="_blank">Ouvir</a>
+        </div>
+      `;
+    }
+
+    if (tipo === "paz") {
+      conteudo = `
+        <div class="card">
+          <p><strong>Caetano Veloso - O Leãozinho</strong></p>
+          <p>"Gosto muito de te ver leãozinho"</p>
+          <a href="https://www.youtube.com/watch?v=QdH7Hn6H8kM" target="_blank">Ouvir</a>
+        </div>
+
+        <div class="card">
+          <p><strong>Gilberto Gil - A Paz</strong></p>
+          <p>"Eu vim falar de paz"</p>
+          <a href="https://www.youtube.com/watch?v=F7h3i7Xh5cM" target="_blank">Ouvir</a>
+        </div>
+      `;
+    }
+
+    if (tipo === "saudade") {
+      conteudo = `
+        <div class="card">
+          <p><strong>Djavan - Oceano</strong></p>
+          <p>"Assim que o dia amanheceu lá no mar alto da paixão"</p>
+          <a href="https://www.youtube.com/watch?v=Z6J9s8z9R9E" target="_blank">Ouvir</a>
+        </div>
+
+        <div class="card">
+          <p><strong>Nando Reis - Pra Você Guardei o Amor</strong></p>
+          <p>"Pra você guardei o amor que aprendi vendo os meus pais"</p>
+          <a href="https://www.youtube.com/watch?v=3u7g1g8K7jQ" target="_blank">Ouvir</a>
+        </div>
+      `;
+    }
+
+    resultado.innerHTML = conteudo;
+  }
+</script>
+
+</body>
+</html>
